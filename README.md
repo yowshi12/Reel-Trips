@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">
-  <img src="app/assets/images/reellogo.png" width="60" align="middle" alt="Reel Trips logo"/> 🎣 Reel Trips
+  <img src="app/assets/images/reellogo.png" width="60" align="middle" alt="Reel Trips logo"/> Reel Trips
 </h1>
 
 
