@@ -69,7 +69,3 @@ Built in a team of 4 as the final project of the Le Wagon Web Development Bootca
 - Paul Essing
 
 ---
-
-Original team repository: [annieha1010/reel-trips](https://github.com/annieha1010/reel-trips)
-
-Rails app generated with [lewagon/rails-templates](https://github.com/lewagon/rails-templates), created by the [Le Wagon coding bootcamp](https://www.lewagon.com) team.
